@@ -117,6 +117,7 @@ MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret_key
 PORT=5000
 
+
 🛠️ Installation & Setup
 1️⃣ Clone the repository
 git clone https://github.com/yourusername/blog-to-go.git
@@ -170,6 +171,13 @@ PUT /api/admin/ban/:id
 PUT /api/admin/promote/:id
 PUT /api/admin/demote/:id
 DELETE /api/admin/delete/:id
+
+
+Admin ID and Password:
+
+email : adminParshav@gmail.com  
+password : 123456
+
 
 ⭐ If you like this project, give it a star!
 
